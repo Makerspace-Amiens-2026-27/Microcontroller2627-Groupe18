@@ -1,4 +1,4 @@
-# Nom du projet
+# Console Microcontroleur groupe 18
 
 > [!IMPORTANT]
 > **À modifier** : ce repo a été créé depuis le template de projet du MakerSpace d'Amiens.
@@ -13,5 +13,7 @@ Une phrase qui explique ce que fait le projet et pour qui.
 
 ## Équipe
 
-- Prénom Nom
-- Prénom Nom
+- Obame Noe
+- Van Nespn Yann
+
+##
